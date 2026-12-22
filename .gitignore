@@ -1,0 +1,45 @@
+# Private application data, credentials and client files
+.data/
+.andromity/
+*.session-secret
+session-secret
+admin.json
+references.json
+references/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.credential*
+*.secret*
+credentials*
+
+# Dependencies and generated caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Local QA evidence only — never deploy test material
+screenshots/
+qa/

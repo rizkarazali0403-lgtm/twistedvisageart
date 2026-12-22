@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#987968">
+  <meta name="description" content="Twisted Visage — Art Beyond the Ordinary. Two creative worlds: Lixue (day, design) and Lilith (night, illustration).">
+  <title>Twisted Visage — Art Beyond the Ordinary</title>
+  <link rel="icon" type="image/png" href="assets/twisted-visage/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#main">Skip to content</a>
+
+  <div id="loading-screen" class="loader" hidden>
+    <div class="loader__inner" role="status" aria-live="polite">
+      <img class="loader__logo" src="assets/twisted-visage/logo.png" alt="Twisted Visage logo">
+      <p class="loader__eyebrow" id="loader-eyebrow">One brand · Two worlds</p>
+      <h1 class="loader__title">TWISTED VISAGE</h1>
+      <p class="loader__tagline" id="loader-tagline">Art Beyond the Ordinary</p>
+      <div class="loader__track" aria-hidden="true"><span id="loader-fill" class="loader__fill"></span></div>
+      <p class="loader__progress"><span id="loader-percent">0</span>%</p>
+      <button id="skip-loader" class="loader__skip" type="button">Skip intro</button>
+    </div>
+  </div>
+
+  <header id="site-header" class="site-header"></header>
+  <main id="main" class="site-main" tabindex="-1"></main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="modal-root"></div>
+
+  <script src="content-defaults.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+﻿{
+  "name": "twisted-visage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twisted Visage official website and private admin studio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup-admin": "node setup-admin.js",
+    "build": "python build.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
