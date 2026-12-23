@@ -11,7 +11,7 @@ const crypto = require("node:crypto");
 const readline = require("node:readline");
 
 const ROOT = __dirname;
-const DATA_DIR = path.join(ROOT, ".data");
+const DATA_DIR = process.env.TV_DATA_DIR ? path.resolve(process.env.TV_DATA_DIR) : path.join(ROOT, ".data");
 const ADMIN_FILE = path.join(DATA_DIR, "admin.json");
 const SECRET_FILE = path.join(DATA_DIR, "session-secret");
 const SCRYPT_OPTIONS = { N: 16384, r: 8, p: 1, maxmem: 32 * 1024 * 1024 };

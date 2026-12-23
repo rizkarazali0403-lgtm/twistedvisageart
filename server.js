@@ -709,6 +709,10 @@ function refFilePath(meta) {
 
 function serveStatic(res, pathname) {
   let relative = pathname;
+  // Reject traversal (including encoded slashes, already decoded here).
+  if (relative.includes('\\') || relative.includes('\0') || relative.split('/').includes('..')) {
+    return json(res, 404, { error: 'Not found.' });
+  }
   if (relative === '/') relative = '/index.html';
   if (relative === '/dist' || relative === '/dist/') relative = '/dist/index.html';
   if (!PUBLIC_FILES.has(relative) && !relative.startsWith('/assets/') && !relative.startsWith('/dist/')) {
@@ -808,7 +812,7 @@ async function handleReferenceSubmit(req, res) {
   const service = safeText(body.service, 160);
   const brief = safeText(body.brief, 4000);
   const files = Array.isArray(body.files) ? body.files : [];
-  if (!name || !service || !brief) return json(res, 400, { error: 'Name, service, and brief are required.' });
+  if (!name || !email || !service || !brief) return json(res, 400, { error: 'Name, a valid email, service, and brief are required.' });
   if (files.length > MAX_REFERENCE_FILES) return json(res, 400, { error: `You can upload up to ${MAX_REFERENCE_FILES} reference images at once.` });
 
   const saved = [];

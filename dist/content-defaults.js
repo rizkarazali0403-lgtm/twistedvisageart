@@ -169,7 +169,7 @@
       "inquiryBrief": "Brief:",
       "inquiryPayment": "Payment policy: 50% DP before work begins, 50% after preview approval.",
       "formCopy": "Copy message",
-      "formEmail": "Email (optional)",
+      "formEmail": "Email",
       "formEmailPlaceholder": "you@example.com",
       "refLabel": "Reference images (optional)",
       "refHint": "Add as many reference images as you need. You can remove a file before sending.",
@@ -344,7 +344,7 @@
       "inquiryBrief": "Brief:",
       "inquiryPayment": "Kebijakan pembayaran: DP 50% sebelum pekerjaan dimulai, 50% setelah preview disetujui.",
       "formCopy": "Salin pesan",
-      "formEmail": "Email (opsional)",
+      "formEmail": "Email",
       "formEmailPlaceholder": "nama@contoh.com",
       "refLabel": "Gambar referensi (opsional)",
       "refHint": "Tambahkan gambar referensi sebanyak yang dibutuhkan. Kamu bisa menghapus file yang salah sebelum mengirim.",
@@ -371,7 +371,7 @@
     "id": "Setiap aset yang diberikan dikelompokkan sesuai isinya. Kedua poster masuk Poster Design; seni karakter orisinal tetap bersama ilustrasi."
   },
   "contact": {
-    "email": "",
+    "email": "twistedvisageart@gmail.com",
     "instagram": "",
     "tiktok": ""
   },

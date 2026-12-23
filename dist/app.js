@@ -591,7 +591,7 @@
             <form class="form-card" id="contact-form" novalidate>
               <h2>${u('inquiryTitle')}</h2>
               <div class="field"><label for="c-name">${u('formName')}</label><input id="c-name" name="name" autocomplete="name" required></div>
-              <div class="field"><label for="c-email">${u('formEmail')}</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="${u('formEmailPlaceholder')}"></div>
+              <div class="field"><label for="c-email">${u('formEmail')}</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="${u('formEmailPlaceholder')}" required></div>
               <div class="field"><label for="c-world">${u('formWorld')}</label><select id="c-world" name="world"><option value="lixue" ${world === 'lixue' ? 'selected' : ''}>${u('formWorldLixue')}</option><option value="lilith" ${world === 'lilith' ? 'selected' : ''}>${u('formWorldLilith')}</option></select></div>
               <div class="field"><label for="c-service">${u('formService')}</label><input id="c-service" name="service" placeholder="${u('formServicePlaceholder')}" required></div>
               <div class="field"><label for="c-message">${u('formBrief')}</label><textarea id="c-message" name="message" placeholder="${u('formBriefPlaceholder')}" required></textarea></div>
@@ -956,7 +956,7 @@
     const email = String(data.get('email') || '').trim();
     const service = String(data.get('service') || '').trim();
     const brief = String(data.get('message') || '').trim();
-    if (!name || !service || !brief) {
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !service || !brief) {
       setRefStatus(ui('validationRequired'), true);
       return;
     }
