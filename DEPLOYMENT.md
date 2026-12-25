@@ -38,7 +38,7 @@ If your host uses an ephemeral filesystem, mount persistent storage and set:
 4. Back up `.data/` and `assets/uploads/`.
 
 ## Start command
-- Build (optional, regenerates dist): `python build.py`
+- Build (optional, regenerates dist): `npm run build:dist` (run by hand; needs Python and Pillow)
 - Start: `npm start` (or `node server.js`)
 
 ## Security notes

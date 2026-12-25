@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node server.js",
     "setup-admin": "node setup-admin.js",
-    "build": "python build.py"
+    "build:dist": "python build.py"
   },
   "engines": {
     "node": ">=18"
